@@ -1,0 +1,1 @@
+For support requests please use [Issues](https://github.com/stansw/vsts-open-in-powerbi/issues)
