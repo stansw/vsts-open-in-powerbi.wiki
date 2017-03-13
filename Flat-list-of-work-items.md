@@ -5,4 +5,4 @@ The only difference is in two additional columns `Index`, which reflects sorting
 ![Walkthrough](https://raw.githubusercontent.com/stansw/vsts-open-in-powerbi/master/Doc/flat_example.png)
 
 #### Resources
-[Team Services: Flat list of work items](https://www.visualstudio.com/en-us/docs/work/track/using-queries#flat-list-query)
+* [Team Services: Flat list of work items](https://www.visualstudio.com/en-us/docs/work/track/using-queries#flat-list-query)
