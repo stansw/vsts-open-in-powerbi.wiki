@@ -15,6 +15,6 @@ For support requests please create new [Issues](https://github.com/stansw/vsts-o
 
   **Important**. Before you make any changes please backup *.pbix file with your reports.
 
-  [Functions.VSTS](https://github.com/stansw/vsts-open-in-powerbi/blob/master/vNext/pq/Functions.VSTS..txt)
+  [Functions.VSTS](https://github.com/stansw/vsts-open-in-powerbi/blob/master/pq/Functions.VSTS.txt)
 
   ![picklistId](https://raw.githubusercontent.com/stansw/vsts-open-in-powerbi/master/Doc/picklistId_error.png)
