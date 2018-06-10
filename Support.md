@@ -17,4 +17,4 @@ For support requests please create new [Issues](https://github.com/stansw/vsts-o
 
   [Functions.VSTS](https://github.com/stansw/vsts-open-in-powerbi/blob/master/pq/Functions.VSTS.txt)
 
-  ![picklistId](https://raw.githubusercontent.com/stansw/vsts-open-in-powerbi/master/Doc/picklistId_error.png)
+  ![picklistId](https://raw.githubusercontent.com/stansw/vsts-open-in-powerbi/master/doc/picklistId_error.png)
